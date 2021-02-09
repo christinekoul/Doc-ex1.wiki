@@ -1,7 +1,9 @@
-Welcome to the wiki for Doc-ex1
-===============================
+Welcome to the wiki or Doc-ex1
+==============
 
-Bulleted List:
-- a
-- b
-- c
+A bulleted list:
+
+-  a
+-  b
+-  c
+
